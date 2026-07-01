@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard do Consultório</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Gestão clínica com dados fictícios</p>
+      <h1>Dashboard do Consultório</h1>
+      <p class="subtitle">
+        Visão administrativa para acompanhar contatos, sessões, receita estimada e indicadores de organização.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kpi-grid">
+      <article class="card">
+        <span>Contatos recebidos</span>
+        <strong id="kpi-contatos">-</strong>
+      </article>
+
+      <article class="card">
+        <span>Sessões realizadas</span>
+        <strong id="kpi-sessoes">-</strong>
+      </article>
+
+      <article class="card">
+        <span>Receita estimada</span>
+        <strong id="kpi-receita">-</strong>
+      </article>
+
+      <article class="card">
+        <span>Pacientes ativos</span>
+        <strong id="kpi-pacientes">-</strong>
+      </article>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="panel">
+        <h2>Evolução mensal de sessões</h2>
+        <canvas id="graficoSessoes"></canvas>
+      </article>
+
+      <article class="panel">
+        <h2>Receita estimada por mês</h2>
+        <canvas id="graficoReceita"></canvas>
+      </article>
+    </section>
+
+    <section class="panel insight">
+      <h2>Leitura estratégica</h2>
+      <p id="insight-texto">
+        Carregando análise dos dados fictícios...
+      </p>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

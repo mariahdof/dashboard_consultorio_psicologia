@@ -1,0 +1,68 @@
+[
+  {
+    "mes": "Janeiro",
+    "contatos": 28,
+    "agendamentos": 18,
+    "sessoes_realizadas": 62,
+    "faltas": 4,
+    "remarcacoes": 6,
+    "receita_estimada": 9300,
+    "origem_principal": "Instagram",
+    "pacientes_ativos": 16
+  },
+  {
+    "mes": "Fevereiro",
+    "contatos": 34,
+    "agendamentos": 22,
+    "sessoes_realizadas": 71,
+    "faltas": 3,
+    "remarcacoes": 5,
+    "receita_estimada": 10650,
+    "origem_principal": "Indicação",
+    "pacientes_ativos": 19
+  },
+  {
+    "mes": "Março",
+    "contatos": 41,
+    "agendamentos": 27,
+    "sessoes_realizadas": 83,
+    "faltas": 5,
+    "remarcacoes": 7,
+    "receita_estimada": 12450,
+    "origem_principal": "Doctoralia",
+    "pacientes_ativos": 22
+  },
+  {
+    "mes": "Abril",
+    "contatos": 38,
+    "agendamentos": 25,
+    "sessoes_realizadas": 79,
+    "faltas": 6,
+    "remarcacoes": 8,
+    "receita_estimada": 11850,
+    "origem_principal": "Instagram",
+    "pacientes_ativos": 21
+  },
+  {
+    "mes": "Maio",
+    "contatos": 45,
+    "agendamentos": 31,
+    "sessoes_realizadas": 92,
+    "faltas": 4,
+    "remarcacoes": 6,
+    "receita_estimada": 13800,
+    "origem_principal": "Google",
+    "pacientes_ativos": 25
+  },
+  {
+    "mes": "Junho",
+    "contatos": 52,
+    "agendamentos": 36,
+    "sessoes_realizadas": 104,
+    "faltas": 5,
+    "remarcacoes": 9,
+    "receita_estimada": 15600,
+    "origem_principal": "Indicação",
+    "pacientes_ativos": 28
+  }
+]
